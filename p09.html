@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>团建09｜生日宴·包间布置场（多风格版）｜素人贴素材包（公开版）</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", "Segoe UI", sans-serif; background: #faf6f0; color: #3d2f28; line-height: 1.7; padding-bottom: 48px; }
+  header { background: linear-gradient(135deg, #b5651d 0%, #d98c3f 100%); color: #fff; padding: 26px 18px 22px; text-align: center; }
+  header .brand { font-size: 13px; letter-spacing: 2px; opacity: .85; display: block; }
+  header h1 { font-size: 21px; margin-top: 6px; font-weight: 700; }
+  header .sub { font-size: 12.5px; margin-top: 8px; opacity: .9; display: block; }
+  main { max-width: 720px; margin: 0 auto; padding: 16px 14px 0; }
+  .card { background: #fff; border-radius: 14px; padding: 18px 16px; margin-bottom: 16px; box-shadow: 0 2px 10px rgba(120, 80, 40, .07); }
+  .card h2 { font-size: 16px; color: #b5651d; margin-bottom: 12px; display: flex; align-items: center; gap: 8px; }
+  .card h2 .no { background: #b5651d; color: #fff; width: 22px; height: 22px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-size: 12px; flex: none; }
+  .btn { appearance: none; border: none; background: #ff2442; color: #fff; font-size: 14px; font-weight: 600; padding: 9px 18px; border-radius: 20px; cursor: pointer; -webkit-tap-highlight-color: transparent; transition: transform .08s ease; }
+  .btn:active { transform: scale(.95); }
+  .btn.ghost { background: #fff; color: #ff2442; border: 1.5px solid #ff2442; }
+  .btn.ok { background: #34c77b; }
+  .img-grid { display: grid; grid-template-columns: 1fr; gap: 14px; }
+  .img-card { text-align: center; }
+  .img-card img { width: 100%; border-radius: 10px; display: block; cursor: zoom-in; }
+  .img-meta { margin-top: 8px; display: flex; flex-direction: column; gap: 3px; text-align: left; }
+  .img-meta .p-tag { font-size: 13px; font-weight: 700; color: #3d2f28; }
+  .img-meta .p-desc { font-size: 12px; color: #8a7a6d; }
+  .save-hint { margin-top: 6px; font-size: 12px; color: #b5651d; background: #faf1e3; border-radius: 8px; padding: 5px 10px; display: inline-block; }
+  .title-item { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 12px 0; border-bottom: 1px dashed #efe5d8; }
+  .title-item:last-child { border-bottom: none; }
+  .title-item .t-text { flex: 1; font-size: 15px; font-weight: 600; }
+  .copy-box { background: #faf6f0; border-radius: 10px; padding: 14px; font-size: 14.5px; white-space: pre-line; color: #4a3a30; margin-bottom: 10px; }
+  .ver-head { display: flex; align-items: center; gap: 8px; margin: 4px 0 10px; }
+  .ver-head .badge { font-size: 12px; font-weight: 700; border-radius: 10px; padding: 3px 10px; display: inline-block; }
+  .ver-head .badge.rec { background: #ffe9c7; color: #b5651d; }
+  .ver-head .badge.alt { background: #eef3f0; color: #5e8f7c; }
+  .ver-head .ver-note { font-size: 12px; color: #a09286; }
+  .action-row { margin-top: 8px; display: flex; gap: 10px; flex-wrap: wrap; }
+  .tags { display: flex; flex-wrap: wrap; gap: 8px; }
+  .tags span { background: #fdecec; color: #ff2442; border-radius: 14px; padding: 4px 12px; font-size: 13px; font-weight: 600; }
+  .tags span.kw { background: #fff3dd; color: #b5651d; }
+  .tips li { font-size: 13.5px; color: #6b5a4d; margin: 0 0 8px 18px; }
+  .all-copy-bar { position: sticky; top: 10px; z-index: 10; display: flex; justify-content: center; margin-bottom: 16px; gap: 10px; flex-wrap: wrap; }
+  .all-copy-bar .btn { box-shadow: 0 4px 14px rgba(255, 36, 66, .35); padding: 11px 22px; font-size: 15px; }
+  .btn.jump { background: #2b2b33; text-decoration: none; box-shadow: 0 4px 14px rgba(43, 43, 51, .35); }
+  #toast { position: fixed; left: 50%; bottom: 60px; transform: translateX(-50%) translateY(20px); background: rgba(0,0,0,.75); color: #fff; font-size: 14px; padding: 9px 20px; border-radius: 20px; opacity: 0; pointer-events: none; transition: all .25s ease; z-index: 99; }
+  #toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+  .note { font-size: 12px; color: #a09286; margin-top: 10px; }
+</style>
+</head>
+<body>
+<header>
+  <span class="brand">藕遇·湖北味道（白云站）· 素人贴素材包</span>
+  <h1>团建09｜生日宴·包间布置场（多风格版）</h1>
+  <span class="sub">调色配图 · 三种风格文案 · 一键复制 · 一键跳小红书图文发布</span>
+</header>
+
+<main>
+  <div class="all-copy-bar">
+    <button class="btn" onclick="copyFull('t1','bodyA',this)">📝 一键复制完整笔记（主推风格）</button>
+    <button class="btn jump" onclick="goPublish(this)">🚀 打开小红书图文发布页</button>
+    <button class="btn ghost" onclick="copyEl('xhsUrl', this)">🔗 复制发布页链接</button>
+  </div>
+  <div style="text-align:center;margin:-4px 0 12px;font-size:12px;color:#a09286;">三步发布：①选风格一键复制 → ②长按保存全部图片 → ③打开发布页粘贴上传；按钮打不开就复制链接到浏览器打开</div>
+
+  <section class="card">
+    <h2><span class="no">1</span><span>配图（按 P1→P3 顺序上传，共 3 张）</span></h2>
+    <div class="img-grid">
+      <div class="img-card">
+        <img src="p09_1.jpg" alt="P1｜封面主图 · 包间气球全景" onclick="window.open(this.src)">
+        <div class="img-meta">
+          <span class="p-tag">P1｜封面主图 · 包间气球全景</span>
+          <span class="p-desc">圆桌+气球+生日快乐字牌，竖版 3:4，喜庆暖调</span>
+        </div>
+        <span class="save-hint">📱 手机长按图片保存 ｜ 💻 电脑右键「另存为」｜ 点击看大图</span>
+      </div>
+      <div class="img-card">
+        <img src="p09_2.jpg" alt="P2｜生日快乐字牌近景" onclick="window.open(this.src)">
+        <div class="img-meta">
+          <span class="p-tag">P2｜生日快乐字牌近景</span>
+          <span class="p-desc">发光字牌+心形装饰，仪式感细节</span>
+        </div>
+        <span class="save-hint">📱 手机长按图片保存 ｜ 💻 电脑右键「另存为」｜ 点击看大图</span>
+      </div>
+      <div class="img-card">
+        <img src="p09_3.jpg" alt="P3｜桌面布置细节" onclick="window.open(this.src)">
+        <div class="img-meta">
+          <span class="p-tag">P3｜桌面布置细节</span>
+          <span class="p-desc">福字纸杯+茶具摆盘，包间精致感</span>
+        </div>
+        <span class="save-hint">📱 手机长按图片保存 ｜ 💻 电脑右键「另存为」｜ 点击看大图</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2><span class="no">2</span><span>标题（三选一，均在 10 字内）</span></h2>
+    <div class="title-item"><span class="t-text">① 闺蜜生日宴布置绝了</span><button class="btn ghost" onclick="copyEl('t1', this)">复制</button></div>
+    <div class="title-item"><span class="t-text">② 包间过生日氛围拉满</span><button class="btn ghost" onclick="copyEl('t2', this)">复制</button></div>
+    <div class="title-item"><span class="t-text">③ 生日餐厅被我找到了</span><button class="btn ghost" onclick="copyEl('t3', this)">复制</button></div>
+    <div class="note">风格A 配标题①，风格B 随手分享配②，风格C 出片攻略配③；多号同发请各自换标题并错峰 30 分钟以上</div>
+  </section>
+
+  <section class="card">
+    <h2><span class="no">3</span><span>正文（三种风格选一种，全部 250 字内）</span></h2>
+    <div class="ver-head">
+      <span class="badge rec">风格A·惊喜记录｜主推</span>
+      <span class="ver-note">约200字，订包间给闺蜜过生日角度</span>
+    </div>
+    <div class="copy-box" id="bodyA">提前一周给闺蜜订的生日包间，到店那一刻她尖叫了。
+订包间的时候只说了一句「想过生日」，店家就把气球、生日快乐字牌、桌面小心思全布置好了。大圆桌配上装饰，一进门氛围直接拉满，寿星走到哪拍到哪。
+吃着湖北菜唱着歌，寿星说这是她过过最有排面的生日。
+📍藕遇·湖北味道，白云站附近，地铁顺路。
+下次谁的生日，我知道去哪了。你们给朋友准备过什么生日惊喜？评论区取取经👇</div>
+    <div class="action-row">
+      <button class="btn" onclick="copyEl('bodyA', this)">复制正文</button>
+      <button class="btn ghost" onclick="copyFull('t1','bodyA',this)">复制完整笔记（标题1＋风格A＋标签）</button>
+    </div>
+    <div class="ver-head">
+      <span class="badge alt">风格B·简短随手分享</span>
+      <span class="ver-note">约100字，日常刷存在感</span>
+    </div>
+    <div class="copy-box" id="bodyB">闺蜜生日宴选的包间，氛围感直接赢麻了。
+气球字牌布置齐活，大圆桌坐着舒服，菜也硬，寿星全程笑到合不拢嘴。
+📍藕遇·湖北味道，白云站附近
+你们生日都去哪过？</div>
+    <div class="action-row">
+      <button class="btn" onclick="copyEl('bodyB', this)">复制正文</button>
+      <button class="btn ghost" onclick="copyFull('t2','bodyB',this)">复制完整笔记（标题2＋风格B＋标签）</button>
+    </div>
+    <div class="ver-head">
+      <span class="badge alt">风格C·出片攻略</span>
+      <span class="ver-note">约190字，配 18:00-20:00 发布时段</span>
+    </div>
+    <div class="copy-box" id="bodyC">包间过生日想出片的，直接抄这个作业。
+机位一：进门先拍全景，气球和字牌一起入画，横构图；机位二：字牌近景，用大光圈虚化后面的人，寿星脸自然就亮了；机位三：桌面细节，茶杯福字纸杯摆整齐，俯拍质感直接翻倍。
+布置店家全包，你只管带着寿星和手机来。
+📍藕遇·湖北味道，白云站附近。
+你们拍生日照都有什么压箱底机位？评论区交出来📸</div>
+    <div class="action-row">
+      <button class="btn" onclick="copyEl('bodyC', this)">复制正文</button>
+      <button class="btn ghost" onclick="copyFull('t3','bodyC',this)">复制完整笔记（标题3＋风格C＋标签）</button>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2><span class="no">4</span><span>话题标签（品牌词＋品类词＋场景词，12个打满，三种风格通用）</span></h2>
+    <div class="tags">
+      <span>#藕遇湖北味道</span>
+      <span>#广州湖北菜</span>
+      <span>#生日宴</span>
+      <span>#生日餐厅</span>
+      <span>#包间布置</span>
+      <span class="kw">#白云站美食</span>
+      <span class="kw">#附近美食推荐</span>
+      <span class="kw">#广州探店</span>
+      <span class="kw">#广州美食</span>
+      <span class="kw">#生日聚餐</span>
+      <span class="kw">#白云区美食</span>
+      <span class="kw">#广州宝藏小店</span>
+    </div>
+    <div class="action-row"><button class="btn" onclick="copyEl('noteTags', this)">复制全部标签</button></div>
+    <div class="note">品牌词 #藕遇湖北味道 每篇必带；本篇轻埋「生日宴 / 包间布置」，抓订包间需求</div>
+  </section>
+
+  <section class="card">
+    <h2><span class="no">5</span><span>发布提醒</span></h2>
+    <ul class="tips">
+      <li>发布时间：12:00-13:00 或 18:00-20:00 错峰发布，场景共鸣风格建议对应时段发</li>
+      <li>配图顺序固定：P1 → P2 → P3，P1 为封面</li>
+      <li>发布前建议按自己语气微调一两句，更真实；网页发布需扫码登录自己的小红书账号</li>
+      <li>同一账号每周不超过 3 篇；本篇与团建07/08 若同一账号发，各篇间隔至少 3 天</li>
+      <li>发布后 1 小时内回复评论区，改善零评论问题</li>
+      <li>不添加极限词、功效承诺；未标价格处勿自行编造</li>
+    </ul>
+    <div class="note">素材来源：台账选题清单·团建09｜配图为门店实拍暖调调色，无贴纸无文字，可直接使用</div>
+  </section>
+</main>
+
+<div style="display:none">
+  <span id="t1">闺蜜生日宴布置绝了</span>
+  <span id="t2">包间过生日氛围拉满</span>
+  <span id="t3">生日餐厅被我找到了</span>
+  <span id="xhsUrl">https://creator.xiaohongshu.com/publish/imgNote</span>
+  <span id="noteTags">#藕遇湖北味道 #广州湖北菜 #生日宴 #生日餐厅 #包间布置 #白云站美食 #附近美食推荐 #广州探店 #广州美食 #生日聚餐 #白云区美食 #广州宝藏小店</span>
+</div>
+
+<div id="toast">✓ 已复制，去小红书粘贴吧</div>
+
+<script>
+  function showToast(msg) {
+    var t = document.getElementById('toast');
+    t.textContent = msg;
+    t.classList.add('show');
+    setTimeout(function(){ t.classList.remove('show'); }, 1600);
+  }
+  function copyText(text, btn) {
+    var done = function() {
+      showToast('✓ 已复制，去小红书粘贴吧');
+      if (btn) {
+        var old = btn.textContent;
+        btn.textContent = '已复制 ✓';
+        btn.classList.add('ok');
+        setTimeout(function(){ btn.textContent = old; btn.classList.remove('ok'); }, 1600);
+      }
+    };
+    var fallback = function() {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.focus(); ta.select();
+      try {
+        if (document.execCommand('copy')) { done(); }
+        else { showToast('复制失败，请长按文字手动复制'); }
+      } catch (e) { showToast('复制失败，请长按文字手动复制'); }
+      document.body.removeChild(ta);
+    };
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(text).then(done).catch(fallback);
+    } else { fallback(); }
+  }
+  function copyEl(id, btn) { copyText(document.getElementById(id).innerText, btn); }
+  function copyFull(titleId, bodyId, btn) {
+    var title = document.getElementById(titleId).innerText;
+    var body = document.getElementById(bodyId).innerText;
+    var tags = document.getElementById('noteTags').innerText;
+    copyText(title + '\n\n' + body + '\n\n' + tags, btn);
+  }
+  function goPublish(btn) {
+    var url = document.getElementById('xhsUrl').innerText;
+    var w = null;
+    try { w = window.open(url, '_blank'); } catch (e) { w = null; }
+    if (!w) { window.location.href = url; }
+    showToast('正在打开小红书发布页…打不开就点「复制发布页链接」');
+  }
+</script>
+</body>
+</html>
