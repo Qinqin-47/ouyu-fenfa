@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>菜品19·湖北蒸菜（多风格版）｜素人贴素材包（公开版）</title>
+<style>
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", "Segoe UI", sans-serif; background: #faf6f0; color: #3d2f28; line-height: 1.7; padding-bottom: 48px; }
+  header { background: linear-gradient(135deg, #b5651d 0%, #d98c3f 100%); color: #fff; padding: 26px 18px 22px; text-align: center; }
+  header .brand { font-size: 13px; letter-spacing: 2px; opacity: .85; display: block; }
+  header h1 { font-size: 21px; margin-top: 6px; font-weight: 700; }
+  header .sub { font-size: 12.5px; margin-top: 8px; opacity: .9; display: block; }
+  main { max-width: 720px; margin: 0 auto; padding: 16px 14px 0; }
+  .card { background: #fff; border-radius: 14px; padding: 18px 16px; margin-bottom: 16px; box-shadow: 0 2px 10px rgba(120, 80, 40, .07); }
+  .card h2 { font-size: 16px; color: #b5651d; margin-bottom: 12px; display: flex; align-items: center; gap: 8px; }
+  .card h2 .no { background: #b5651d; color: #fff; width: 22px; height: 22px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-size: 12px; flex: none; }
+  .btn { appearance: none; border: none; background: #ff2442; color: #fff; font-size: 14px; font-weight: 600; padding: 9px 18px; border-radius: 20px; cursor: pointer; -webkit-tap-highlight-color: transparent; transition: transform .08s ease; }
+  .btn:active { transform: scale(.95); }
+  .btn.ghost { background: #fff; color: #ff2442; border: 1.5px solid #ff2442; }
+  .btn.ok { background: #34c77b; }
+  .img-grid { display: grid; grid-template-columns: 1fr; gap: 14px; }
+  .img-card { text-align: center; }
+  .img-card img { width: 100%; border-radius: 10px; display: block; cursor: zoom-in; }
+  .img-meta { margin-top: 8px; display: flex; flex-direction: column; gap: 3px; text-align: left; }
+  .img-meta .p-tag { font-size: 13px; font-weight: 700; color: #3d2f28; }
+  .img-meta .p-desc { font-size: 12px; color: #8a7a6d; }
+  .save-hint { margin-top: 6px; font-size: 12px; color: #b5651d; background: #faf1e3; border-radius: 8px; padding: 5px 10px; display: inline-block; }
+  .title-item { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 12px 0; border-bottom: 1px dashed #efe5d8; }
+  .title-item:last-child { border-bottom: none; }
+  .title-item .t-text { flex: 1; font-size: 15px; font-weight: 600; }
+  .copy-box { background: #faf6f0; border-radius: 10px; padding: 14px; font-size: 14.5px; white-space: pre-line; color: #4a3a30; margin-bottom: 10px; }
+  .ver-head { display: flex; align-items: center; gap: 8px; margin: 4px 0 10px; }
+  .ver-head .badge { font-size: 12px; font-weight: 700; border-radius: 10px; padding: 3px 10px; display: inline-block; }
+  .ver-head .badge.rec { background: #ffe9c7; color: #b5651d; }
+  .ver-head .badge.alt { background: #eef3f0; color: #5e8f7c; }
+  .ver-head .ver-note { font-size: 12px; color: #a09286; }
+  .action-row { margin-top: 8px; display: flex; gap: 10px; flex-wrap: wrap; }
+  .tags { display: flex; flex-wrap: wrap; gap: 8px; }
+  .tags span { background: #fdecec; color: #ff2442; border-radius: 14px; padding: 4px 12px; font-size: 13px; font-weight: 600; }
+  .tags span.kw { background: #fff3dd; color: #b5651d; }
+  .tips li { font-size: 13.5px; color: #6b5a4d; margin: 0 0 8px 18px; }
+  .all-copy-bar { position: sticky; top: 10px; z-index: 10; display: flex; justify-content: center; margin-bottom: 16px; gap: 10px; flex-wrap: wrap; }
+  .all-copy-bar .btn { box-shadow: 0 4px 14px rgba(255, 36, 66, .35); padding: 11px 22px; font-size: 15px; }
+  .btn.jump { background: #2b2b33; text-decoration: none; box-shadow: 0 4px 14px rgba(43, 43, 51, .35); }
+  #toast { position: fixed; left: 50%; bottom: 60px; transform: translateX(-50%) translateY(20px); background: rgba(0,0,0,.75); color: #fff; font-size: 14px; padding: 9px 20px; border-radius: 20px; opacity: 0; pointer-events: none; transition: all .25s ease; z-index: 99; }
+  #toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+  .note { font-size: 12px; color: #a09286; margin-top: 10px; }
+</style>
+</head>
+<body>
+<header>
+  <span class="brand">藕遇·湖北味道（白云站）· 素人贴素材包</span>
+  <h1>菜品19·湖北蒸菜（多风格版）</h1>
+  <span class="sub">调色配图 · 三种风格文案 · 一键复制 · 一键跳小红书图文发布</span>
+</header>
+
+<main>
+  <div class="all-copy-bar">
+    <button class="btn" onclick="copyFull('t1','bodyA',this)">📝 一键复制完整笔记（主推风格）</button>
+    <button class="btn jump" onclick="goPublish(this)">🚀 打开小红书图文发布页</button>
+    <button class="btn ghost" onclick="copyEl('xhsUrl', this)">🔗 复制发布页链接</button>
+  </div>
+  <div style="text-align:center;margin:-4px 0 12px;font-size:12px;color:#a09286;">三步发布：①选风格一键复制 → ②长按保存全部图片 → ③打开发布页粘贴上传；按钮打不开就复制链接到浏览器打开</div>
+
+  <section class="card">
+    <h2><span class="no">1</span><span>配图（按 P1→P3 顺序上传，共 3 张）</span></h2>
+    <div class="img-grid">
+      <div class="img-card">
+        <img src="p19_1.jpg" alt="P1｜封面主图 · 珍珠圆子" onclick="window.open(this.src)">
+        <div class="img-meta">
+          <span class="p-tag">P1｜封面主图 · 珍珠圆子</span>
+          <span class="p-desc">蒸笼里白糯米圆子饱满，点缀枸杞葱花，竖版 3:4，复古胶片调色</span>
+        </div>
+        <span class="save-hint">📱 手机长按图片保存 ｜ 💻 电脑右键「另存为」｜ 点击看大图</span>
+      </div>
+      <div class="img-card">
+        <img src="p19_2.jpg" alt="P2｜双色珍珠圆子" onclick="window.open(this.src)">
+        <div class="img-meta">
+          <span class="p-tag">P2｜双色珍珠圆子</span>
+          <span class="p-desc">竹笼里白色和紫米两种圆子，摆得满满当当</span>
+        </div>
+        <span class="save-hint">📱 手机长按图片保存 ｜ 💻 电脑右键「另存为」｜ 点击看大图</span>
+      </div>
+      <div class="img-card">
+        <img src="p19_3.jpg" alt="P3｜梅菜扣肉" onclick="window.open(this.src)">
+        <div class="img-meta">
+          <span class="p-tag">P3｜梅菜扣肉</span>
+          <span class="p-desc">扣肉切片码在梅干菜上，酱汁浓亮</span>
+        </div>
+        <span class="save-hint">📱 手机长按图片保存 ｜ 💻 电脑右键「另存为」｜ 点击看大图</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2><span class="no">2</span><span>标题（三选一，均 ≤20 字，含广州＋湖北菜＋感叹语＋白云＋白云站）</span></h2>
+    <div class="title-item"><span class="t-text">① 广州白云站湖北蒸菜珍珠圆子绝了</span><button class="btn ghost" onclick="copyEl('t1', this)">复制</button></div>
+    <div class="title-item"><span class="t-text">② 广州白云站湖北菜蒸笼一揭太香了</span><button class="btn ghost" onclick="copyEl('t2', this)">复制</button></div>
+    <div class="title-item"><span class="t-text">③ 广州白云站这桌湖北蒸菜太下饭了</span><button class="btn ghost" onclick="copyEl('t3', this)">复制</button></div>
+    <div class="note">风格A 配标题①，风格B 配标题②，风格C 配标题③；多号同发请各自换标题并错峰 30 分钟以上</div>
+  </section>
+
+  <section class="card">
+    <h2><span class="no">3</span><span>正文（三种风格选一种，全部 250 字内）</span></h2>
+    <div class="ver-head">
+      <span class="badge rec">F12 湖北老乡认证</span>
+      <span class="ver-note">主推｜约149字</span>
+    </div>
+    <div class="copy-box" id="bodyA">作为一个湖北人，看到蒸笼端上来就知道这顿稳了。
+珍珠圆子外层糯米蒸得油润，咬开里面肉馅带汁，一颗接一颗停不下来；双色圆子多了紫米的香，口感更糯。梅菜扣肉切得厚薄均匀，肉软烂，梅干菜咸香下饭。
+蒸菜吃的就是这口家里灶台上的味道。
+📍白云站附近的藕遇·湖北味道，带长辈来很省心。
+你们家乡蒸菜会放什么？</div>
+    <div class="action-row">
+      <button class="btn" onclick="copyEl('bodyA', this)">复制正文</button>
+      <button class="btn ghost" onclick="copyFull('t1','bodyA',this)">复制完整笔记（标题①＋本风格＋标签）</button>
+    </div>
+    <div class="ver-head">
+      <span class="badge alt">F13 带娃家庭周末</span>
+      <span class="ver-note">备选｜约105字</span>
+    </div>
+    <div class="copy-box" id="bodyB">周末带娃出来吃饭，蒸菜是不费脑子的选择。
+珍珠圆子小巧，糯米软糯，孩子自己拿着就能吃；梅菜扣肉不辣，配米饭很香。蒸笼保温，吃到最后还是热的。
+📍白云站附近的藕遇·湖北味道，带长辈来很省心。
+你们带娃会点蒸菜吗？</div>
+    <div class="action-row">
+      <button class="btn" onclick="copyEl('bodyB', this)">复制正文</button>
+      <button class="btn ghost" onclick="copyFull('t2','bodyB',this)">复制完整笔记（标题②＋本风格＋标签）</button>
+    </div>
+    <div class="ver-head">
+      <span class="badge alt">F03 长辈聚餐</span>
+      <span class="ver-note">备选｜约120字</span>
+    </div>
+    <div class="copy-box" id="bodyC">每次家里聚餐，我都负责找一家不用费牙口的店。
+这次点了蒸菜，软软糯糯，长辈边吃边点头；扣肉配梅干菜，咸香但不腻，桌上的小辈也抢着夹。
+不用重油重辣，吃完还能坐着聊会儿。
+📍白云站附近的藕遇·湖北味道，带长辈来很省心。
+你们家聚餐谁负责点菜？</div>
+    <div class="action-row">
+      <button class="btn" onclick="copyEl('bodyC', this)">复制正文</button>
+      <button class="btn ghost" onclick="copyFull('t3','bodyC',this)">复制完整笔记（标题③＋本风格＋标签）</button>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2><span class="no">4</span><span>话题标签（10个关键词：品牌词＋品类词＋场景词，前2个作封面词，三种风格通用）</span></h2>
+    <div class="tags">
+      <span>#珍珠圆子</span>
+      <span>#湖北蒸菜</span>
+      <span class="kw">#藕遇湖北味道</span>
+      <span class="kw">#广州湖北菜</span>
+      <span class="kw">#白云站美食</span>
+      <span class="kw">#广州白云站</span>
+      <span class="kw">#梅菜扣肉</span>
+      <span class="kw">#带爸妈吃饭</span>
+      <span class="kw">#家庭聚餐</span>
+      <span class="kw">#广州探店</span>
+    </div>
+    <div class="action-row"><button class="btn" onclick="copyEl('noteTags', this)">复制全部标签</button></div>
+    <div class="note">品牌词 #藕遇湖北味道 每篇必带；封面词「珍珠圆子」「湖北蒸菜」；含缺口低频词，按分层选取，避免同质化</div>
+  </section>
+
+  <section class="card">
+    <h2><span class="no">5</span><span>发布提醒</span></h2>
+    <ul class="tips">
+      <li>发布时间：12:00-13:00 或 18:00-20:00 错峰发布，场景共鸣风格建议对应时段发</li>
+      <li>配图顺序固定：P1 → P3，P1 为封面</li>
+      <li>发布前建议按自己语气微调一两句，更真实；网页发布需扫码登录自己的小红书账号</li>
+      <li>同一账号每周不超过 3 篇；与同账号上一篇间隔至少 3 天</li>
+      <li>发布后 1 小时内回复评论区，改善零评论问题</li>
+      <li>不添加极限词、功效承诺；未标价格处勿自行编造</li>
+    </ul>
+    <div class="note">素材来源：台账选题清单·菜品19·湖北蒸菜｜配图为门店实拍，按复古胶片预设调色，无贴纸无文字，可直接使用</div>
+  </section>
+</main>
+
+<div style="display:none">
+  <span id="t1">广州白云站湖北蒸菜珍珠圆子绝了</span>
+  <span id="t2">广州白云站湖北菜蒸笼一揭太香了</span>
+  <span id="t3">广州白云站这桌湖北蒸菜太下饭了</span>
+  <span id="xhsUrl">https://creator.xiaohongshu.com/publish/imgNote</span>
+  <span id="noteTags">#珍珠圆子 #湖北蒸菜 #藕遇湖北味道 #广州湖北菜 #白云站美食 #广州白云站 #梅菜扣肉 #带爸妈吃饭 #家庭聚餐 #广州探店</span>
+</div>
+
+<div id="toast">✓ 已复制，去小红书粘贴吧</div>
+
+<script>
+
+  function showToast(msg) {
+    var t = document.getElementById('toast');
+    t.textContent = msg;
+    t.classList.add('show');
+    setTimeout(function(){ t.classList.remove('show'); }, 1600);
+  }
+  function copyText(text, btn) {
+    var done = function() {
+      showToast('✓ 已复制，去小红书粘贴吧');
+      if (btn) {
+        var old = btn.textContent;
+        btn.textContent = '已复制 ✓';
+        btn.classList.add('ok');
+        setTimeout(function(){ btn.textContent = old; btn.classList.remove('ok'); }, 1600);
+      }
+    };
+    var fallback = function() {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.focus(); ta.select();
+      try {
+        if (document.execCommand('copy')) { done(); }
+        else { showToast('复制失败，请长按文字手动复制'); }
+      } catch (e) { showToast('复制失败，请长按文字手动复制'); }
+      document.body.removeChild(ta);
+    };
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(text).then(done).catch(fallback);
+    } else { fallback(); }
+  }
+  function copyEl(id, btn) { copyText(document.getElementById(id).innerText, btn); }
+  function copyFull(titleId, bodyId, btn) {
+    var title = document.getElementById(titleId).innerText;
+    var body = document.getElementById(bodyId).innerText;
+    var tags = document.getElementById('noteTags').innerText;
+    copyText(title + '\n\n' + body + '\n\n' + tags, btn);
+  }
+  function goPublish(btn) {
+    var url = document.getElementById('xhsUrl').innerText;
+    var w = null;
+    try { w = window.open(url, '_blank'); } catch (e) { w = null; }
+    if (!w) { window.location.href = url; }
+    showToast('正在打开小红书发布页…打不开就点「复制发布页链接」');
+  }
+</script>
+</body>
+</html>
