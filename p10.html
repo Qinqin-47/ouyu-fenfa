@@ -37,8 +37,13 @@
   .ver-head .ver-note { font-size: 12px; color: #a09286; }
   .action-row { margin-top: 8px; display: flex; gap: 10px; flex-wrap: wrap; }
   .tags { display: flex; flex-wrap: wrap; gap: 8px; }
-  .tags span { background: #fdecec; color: #ff2442; border-radius: 14px; padding: 4px 12px; font-size: 13px; font-weight: 600; }
-  .tags span.kw { background: #fff3dd; color: #b5651d; }
+  .tags .tag { appearance: none; border: none; cursor: pointer; font-family: inherit; background: #fdecec; color: #ff2442; border-radius: 14px; padding: 5px 12px; font-size: 13px; font-weight: 600; line-height: 1.35; transition: transform .08s ease; -webkit-tap-highlight-color: transparent; }
+  .tags .tag.kw { background: #fff3dd; color: #b5651d; }
+  .tags .tag:active { transform: scale(.95); }
+  .tags .tag::after { content: " ⧉"; font-size: 11px; opacity: .65; }
+  .tag-guide { margin-top: 10px; background: #fffaf2; border: 1px solid #f3e4cf; border-radius: 10px; padding: 10px 12px; font-size: 12.5px; color: #7a6555; line-height: 1.65; }
+  .tag-guide b { color: #b5651d; }
+  .tag-guide code { background: #fff; border: 1px solid #eadbc8; border-radius: 4px; padding: 0 4px; color: #ff2442; font-family: inherit; }
   .tips li { font-size: 13.5px; color: #6b5a4d; margin: 0 0 8px 18px; }
   .all-copy-bar { position: sticky; top: 10px; z-index: 10; display: flex; justify-content: center; margin-bottom: 16px; gap: 10px; flex-wrap: wrap; }
   .all-copy-bar .btn { box-shadow: 0 4px 14px rgba(255, 36, 66, .35); padding: 11px 22px; font-size: 15px; }
@@ -57,11 +62,11 @@
 
 <main>
   <div class="all-copy-bar">
-    <button class="btn" onclick="copyFull('t1','bodyA',this)">📝 一键复制完整笔记（主推风格）</button>
+    <button class="btn" onclick="copyFull('t1','bodyA',this)">📝 一键复制标题＋正文（主推风格）</button>
     <button class="btn jump" onclick="goPublish(this)">🚀 打开小红书图文发布页</button>
     <button class="btn ghost" onclick="copyEl('xhsUrl', this)">🔗 复制发布页链接</button>
   </div>
-  <div style="text-align:center;margin:-4px 0 12px;font-size:12px;color:#a09286;">三步发布：①选风格一键复制 → ②长按保存全部图片 → ③打开发布页粘贴上传；按钮打不开就复制链接到浏览器打开</div>
+  <div style="text-align:center;margin:-4px 0 12px;font-size:12px;color:#a09286;">三步发布：①选风格复制标题＋正文 → ②长按保存全部图片 → ③打开发布页粘贴上传；话题用下方话题词逐个点选，按钮打不开就复制链接到浏览器打开</div>
 
   <section class="card">
     <h2><span class="no">1</span><span>配图（按 P1→P3 顺序上传，共 3 张）</span></h2>
@@ -114,7 +119,7 @@
 你们的冬日治愈方式是什么？评论区交换一下🧡</div>
     <div class="action-row">
       <button class="btn" onclick="copyEl('bodyA', this)">复制正文</button>
-      <button class="btn ghost" onclick="copyFull('t1','bodyA',this)">复制完整笔记（标题1＋风格A＋标签）</button>
+      <button class="btn ghost" onclick="copyFull('t1','bodyA',this)">复制标题＋正文（标题1＋风格A）</button>
     </div>
     <div class="ver-head">
       <span class="badge alt">风格B·简短随手分享</span>
@@ -126,7 +131,7 @@
 你们冬天最想去哪儿发呆？</div>
     <div class="action-row">
       <button class="btn" onclick="copyEl('bodyB', this)">复制正文</button>
-      <button class="btn ghost" onclick="copyFull('t2','bodyB',this)">复制完整笔记（标题2＋风格B＋标签）</button>
+      <button class="btn ghost" onclick="copyFull('t2','bodyB',this)">复制标题＋正文（标题2＋风格B）</button>
     </div>
     <div class="ver-head">
       <span class="badge alt">风格C·下班充电共鸣</span>
@@ -139,27 +144,32 @@
 你们下班都怎么给自己回血？评论区蹲一蹲👀</div>
     <div class="action-row">
       <button class="btn" onclick="copyEl('bodyC', this)">复制正文</button>
-      <button class="btn ghost" onclick="copyFull('t3','bodyC',this)">复制完整笔记（标题3＋风格C＋标签）</button>
+      <button class="btn ghost" onclick="copyFull('t3','bodyC',this)">复制标题＋正文（标题3＋风格C）</button>
     </div>
   </section>
 
   <section class="card">
     <h2><span class="no">4</span><span>话题标签（品牌词＋品类词＋场景词，12个打满，三种风格通用）</span></h2>
     <div class="tags">
-      <span>#藕遇湖北味道</span>
-      <span>#广州湖北菜</span>
-      <span>#围炉煮茶</span>
-      <span>#冬日治愈</span>
-      <span>#白云站美食</span>
-      <span class="kw">#附近美食推荐</span>
-      <span class="kw">#广州探店</span>
-      <span class="kw">#广州美食</span>
-      <span class="kw">#冬天该有的样子</span>
-      <span class="kw">#周末去哪儿</span>
-      <span class="kw">#白云区美食</span>
-      <span class="kw">#广州宝藏小店</span>
+      <button type="button" class="tag" onclick="copyTag(this)" title="点击复制关键词（不带#）">#藕遇湖北味道</button>
+      <button type="button" class="tag" onclick="copyTag(this)" title="点击复制关键词（不带#）">#广州湖北菜</button>
+      <button type="button" class="tag" onclick="copyTag(this)" title="点击复制关键词（不带#）">#围炉煮茶</button>
+      <button type="button" class="tag" onclick="copyTag(this)" title="点击复制关键词（不带#）">#冬日治愈</button>
+      <button type="button" class="tag" onclick="copyTag(this)" title="点击复制关键词（不带#）">#白云站美食</button>
+      <button type="button" class="tag kw" onclick="copyTag(this)" title="点击复制关键词（不带#）">#附近美食推荐</button>
+      <button type="button" class="tag kw" onclick="copyTag(this)" title="点击复制关键词（不带#）">#广州探店</button>
+      <button type="button" class="tag kw" onclick="copyTag(this)" title="点击复制关键词（不带#）">#广州美食</button>
+      <button type="button" class="tag kw" onclick="copyTag(this)" title="点击复制关键词（不带#）">#冬天该有的样子</button>
+      <button type="button" class="tag kw" onclick="copyTag(this)" title="点击复制关键词（不带#）">#周末去哪儿</button>
+      <button type="button" class="tag kw" onclick="copyTag(this)" title="点击复制关键词（不带#）">#白云区美食</button>
+      <button type="button" class="tag kw" onclick="copyTag(this)" title="点击复制关键词（不带#）">#广州宝藏小店</button>
     </div>
-    <div class="action-row"><button class="btn" onclick="copyEl('noteTags', this)">复制全部标签</button></div>
+    <div class="action-row">
+      <button class="btn" onclick="copyTagWords(this)">📋 复制全部话题关键词（逐行）</button>
+    </div>
+    <div class="tag-guide">
+      <b>话题怎么打上：</b>正文粘贴后先换行，点小红书输入框下方的「# 话题」按钮（或手动输入 <code>#</code>），再点下面任意一个话题词复制关键词、粘贴到话题搜索框，点选同名词条；<b>显示成蓝色话题才算打上</b>。直接把 <code>#话题</code> 整段粘贴只会变纯文字，平台不会自动识别。
+    </div>
     <div class="note">品牌词 #藕遇湖北味道 每篇必带；本篇轻埋「围炉煮茶 / 冬日治愈」，抓季节情绪</div>
   </section>
 
@@ -194,9 +204,9 @@
     t.classList.add('show');
     setTimeout(function(){ t.classList.remove('show'); }, 1600);
   }
-  function copyText(text, btn) {
+  function copyText(text, btn, okMsg) {
     var done = function() {
-      showToast('✓ 已复制，去小红书粘贴吧');
+      showToast(okMsg || '✓ 已复制，去小红书粘贴吧');
       if (btn) {
         var old = btn.textContent;
         btn.textContent = '已复制 ✓';
@@ -222,11 +232,23 @@
     } else { fallback(); }
   }
   function copyEl(id, btn) { copyText(document.getElementById(id).innerText, btn); }
+  function copyTag(btn) {
+    var word = (btn.textContent || '').replace(/^#/, '').trim();
+    if (!word) { return; }
+    copyText(word, btn, '已复制关键词「' + word + '」；去小红书点 # 话题后粘贴点选');
+  }
+  function copyTagWords(btn) {
+    var words = [];
+    document.querySelectorAll('.tags .tag').forEach(function(el) {
+      var w = (el.textContent || '').replace(/^#/, '').trim();
+      if (w) { words.push(w); }
+    });
+    copyText(words.join('\n'), btn, '已复制 ' + words.length + ' 个话题关键词（逐行），去话题搜索框逐个点选');
+  }
   function copyFull(titleId, bodyId, btn) {
     var title = document.getElementById(titleId).innerText;
     var body = document.getElementById(bodyId).innerText;
-    var tags = document.getElementById('noteTags').innerText;
-    copyText(title + '\n\n' + body + '\n\n' + tags, btn);
+    copyText(title + '\n\n' + body, btn, '✓ 标题＋正文已复制；话题请用下方关键词逐个点选');
   }
   function goPublish(btn) {
     var url = document.getElementById('xhsUrl').innerText;
